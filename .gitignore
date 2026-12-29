@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+.Session.vim
+
+# Lua
+luac.out
+
+# Test and coverage
+coverage/
+*.coverage
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local development
+.env
+.env.*
+!.env.example
