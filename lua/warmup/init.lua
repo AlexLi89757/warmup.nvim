@@ -2,7 +2,7 @@ local M = {}
 local api = vim.api
 
 -- Exercises --------------------------------------------------
-local exercises = require 'exercises'
+local exercises = require 'warmup.excercises'
 
 -- State ------------------------------------------------------
 
